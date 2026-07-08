@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Puducherry</title>
+  <meta name="description" content="A simple one-page HTML and CSS project about Puducherry.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="home">
+    <div class="container header-row">
+      <div>
+        <h1 class="site-title">Discover Puducherry</h1>
+        <p class="site-subtitle">The French Riviera of India</p>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-row">
+        <div>
+          <h2 class="hero-title">Welcome to Puducherry</h2>
+          <p class="hero-text">Puducherry is a calm coastal city known for beaches, French buildings, and peaceful streets.</p>
+          <div class="buttons">
+            <a class="button" href="#highlights">Explore</a>
+            <a class="button button-outline" href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <div class="hero-photo" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Puducherry beach">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2>About Puducherry</h2>
+        <p class="section-text">Puducherry has a mix of Tamil culture and French history. It is a small but beautiful place for a short trip.</p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>History</h3>
+            <p>It was once a French settlement and still has colonial buildings.</p>
+          </article>
+          <article class="card">
+            <h3>Culture</h3>
+            <p>You can see Tamil traditions, churches, cafés, and art together.</p>
+          </article>
+          <article class="card">
+            <h3>Best Time</h3>
+            <p>October to March is the best season to visit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="highlights">
+      <div class="container">
+        <h2>Highlights</h2>
+        <p class="section-text">These are a few easy places to talk about in your project.</p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Promenade Beach</h3>
+            <p>A nice place for walks and sunsets.</p>
+          </article>
+          <article class="card">
+            <h3>French Quarter</h3>
+            <p>Known for colorful houses and quiet streets.</p>
+          </article>
+          <article class="card">
+            <h3>Auroville</h3>
+            <p>A peaceful township near Puducherry.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <h2>Gallery</h2>
+        <p class="section-text">A few simple pictures of Puducherry.</p>
+
+        <div class="gallery-simple">
+          <img class="gallery-image" src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80" alt="Heritage street in Puducherry">
+          <img class="gallery-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="Puducherry beach view">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="section-text">A small form is enough for a beginner project.</p>
+
+        <form class="contact-form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name">
+          </label>
+          <label>
+            Message
+            <textarea rows="4" placeholder="Write your message"></textarea>
+          </label>
+          <button class="button" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-note">© 2026 Discover Puducherry. Simple beginner project.</div>
+  </footer>
+</body>
+</html>
